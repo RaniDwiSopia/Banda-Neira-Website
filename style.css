@@ -1,0 +1,416 @@
+/* Global Styles */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    position: relative;
+    background: transparent; /* supaya blur di ::before terlihat */
+    z-index: 0;
+    opacity: 0;
+    transition: opacity 0.5s ease; 
+}
+
+body.loaded {
+  opacity: 1;
+}
+
+/* Background blur image */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-image: url('../images/Gunung di Banda.jpg'); /* ganti sesuai path */ 
+    background-size: cover;
+    background-position: center;
+    filter: blur(3px);
+    opacity: 0.7;
+    z-index: -1;
+}
+
+/* Konten utama yang di atas background dengan efek glassmorphism */
+main.container, 
+.container, 
+.card, 
+.hero, 
+footer {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    color: #fff !important;   
+}
+
+.card-body,
+.card-title,
+.container > div {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* Main container fleksibel agar mendorong footer ke bawah */
+main.container {
+    flex: 1 0 auto;
+}
+
+/* Footer kecil dan menempel bawah */
+footer.small-footer {
+    flex-shrink: 0;
+    padding-top: 5px !important;
+    padding-bottom: 5px !important;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+footer {
+    background-color: rgba(52, 58, 64, 0.9);
+    color: #fff;
+    margin-top: 30px;
+    padding: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.small-footer .container {
+    padding: 0;
+    margin: 0;
+}
+
+footer.bg-light {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Typography */
+h1, h2, h3 {
+    color: #022142;
+}
+
+p {
+    color: #333333;
+    font-size: 1rem;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  background-color: rgba(2, 33, 66, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 2px 5px rgba(255, 255, 255, 0.2);
+  width: 100%;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.nav-link {
+    color: #fff !important;
+}
+
+.nav-link:hover {
+    color: #f8f9fa !important;
+}
+
+.nav-item .nav-link {
+    color: #fff !important;
+    position: relative;
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+}
+
+.nav-item .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    width: 100%;
+    background-color: #fff; /* Atau ganti dengan warna garis yang kamu mau */
+}
+
+
+/* Hero Section */
+.hero {
+    padding: 50px 0;
+    color: #022142;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 10px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hero img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Container */
+.container {
+    margin: 20px;
+}
+
+/* Kuliner Page */
+.container h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #022142;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card {
+    margin-bottom: 20px;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.container p {
+    font-size: 1rem;
+    color: #333333;
+    margin-top: 20px;
+    padding-top: 10px;
+}
+
+/* Wisata Sejarah Page */
+.container h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #022142;
+    margin-top: 20px;
+}
+
+.container img {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Main Banner */
+.container img.img-fluid {
+    margin-bottom: 30px;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    .container img {
+        max-height: 200px;
+    }
+
+    .container h3 {
+        font-size: 1.2rem;
+    }
+
+    .hero {
+        padding: 30px 0;
+    }
+}
+
+/* Back to Top */
+#backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    background-color: #022142;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+}
+
+#backToTop:hover {
+    background-color: #022142;
+}
+
+img.img-fluid {
+    width: 100%;
+    height: auto;
+}
+
+/* Buttons & Forms */
+button {
+    cursor: pointer;
+}
+
+button:focus {
+    outline: none;
+}
+
+/* Akomodasi Page */
+.accommodation-card {
+    margin-bottom: 30px;
+}
+
+.accommodation-card img {
+    height: 250px;
+}
+
+.accommodation-card .card-body {
+    padding: 20px;
+}
+
+.accommodation-card h5 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #022142;
+}
+
+.accommodation-card p {
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Contact Page */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+    backdrop-filter: blur(4px) !important;
+    -webkit-backdrop-filter: blur(4px) !important;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+
+.contact-form button {
+    background-color: #022142;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.contact-form button:hover {
+    background-color: #022142;
+}
+
+/* Gallery Page */
+.gallery img {
+    margin-bottom: 20px;
+}
+
+.background-blur {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url('../images/Gunung\ di\ Banda.jpg'); /* ganti dengan path bg-mu */
+  background-size: cover;
+  background-position: center;
+  filter: blur(8px);
+  z-index: 0;
+}
+
+/* Supaya konten halaman tetap di atas dan bisa dibaca */
+body > *:not(.background-blur) {
+  position: relative;
+  z-index: 1;
+  /* jika perlu tambah background putih semi transparan untuk konten */
+  /* background-color: rgba(255, 255, 255, 0.8); */
+}
+
+.custom-header {
+  position: relative;
+  color: white;
+  text-align: center;
+  padding: 60px 20px; /* beri ruang di atas dan bawah */
+  min-height: 200px; /* tinggi minimum untuk memastikan teks terlihat */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  z-index: 1; /* penting agar berada di atas blur */
+}
+
+.custom-header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: rgb(0, 0, 0);
+  z-index: 2; /* pastikan teks berada di atas background */
+}
+
+.custom-header::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url('../images/your-header-bg.jpg'); /* sesuaikan */
+  background-size: cover;
+  background-position: center;
+  filter: blur(6px);
+  z-index: 0;
+  opacity: 0.7;
+}
+
+.container {
+  position: relative;
+  z-index: 1; /* biar teks muncul di atas blur */
+}
+
+.custom-header {
+  background-color: rgba(255, 255, 255, 0.1); /* semi-transparan */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+

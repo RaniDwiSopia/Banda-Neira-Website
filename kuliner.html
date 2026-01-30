@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kuliner Banda Neira</title>
+  <link rel="icon" href="images/garuda.png" type="image/png" />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Banda Neira</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link active" href="kuliner.html">Culinary</a></li>
+          <li class="nav-item"><a class="nav-link" href="activity.html">Activities</a></li>
+          <li class="nav-item"><a class="nav-link" href="WisataSejarah.html">Historical Tourism</a></li>
+          <li class="nav-item"><a class="nav-link" href="galery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="akomodasi.html">Accommodation</a>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Kuliner Content -->
+  <main class="container my-5">
+    <h2 class="text-center">Kuliner Khas Banda Neira</h2>
+    <p class="text-center mb-4">
+      Banda Neira menawarkan berbagai pilihan kuliner yang menggugah selera, termasuk hidangan laut segar dan masakan lokal yang unik.
+    </p>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img
+            src="images/Ikan_Kuah_Pala.jpg"
+            class="card-img-top"
+            alt="Ikan Kuah Pala"
+          />
+          <div class="card-body">
+            <h5 class="card-title">Ikan Kuah Pala</h5>
+            <p class="card-text">
+              Olahan ikan memang gak bisa lepas dari kuliner khas daerah di Indonesia timur, termasuk di Banda Neira. Kamu bisa mencicipi ikan kuah pala yang dapat dibuat dari ikan tenggiri, cakalang, dan tongkol.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img
+            src="images/Ulang-ulang.jpg"
+            class="card-img-top"
+            alt="Ulang-ulang"
+          />
+          <div class="card-body">
+            <h5 class="card-title">Ulang-ulang</h5>
+            <p class="card-text">
+              Makanan khas tersebut berbahan sayuran segar, seperti kangkung, kacang panjang, terung, taoge, wortel serta mentimun. Disajikan dengan bumbu kacang kenari yang dihaluskan bersama terasi, cabai, garam dan cuka.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img
+            src="images/kue_manto.jpeg"
+            class="card-img-top"
+            alt="Kue Manto"
+          />
+          <div class="card-body">
+            <h5 class="card-title">Kue Manto</h5>
+            <p class="card-text">
+              Keripik singkong renyah, cocok untuk camilan sambil menikmati pemandangan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center small-footer py-3">
+    <div class="container">
+      © 2025 Banda Neira. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Tombol kembali ke atas -->
+  <button
+    id="backToTop"
+    class="btn btn-dark"
+    onclick="scrollToTop()"
+    aria-label="Kembali ke atas"
+    style="display: none;"
+  >
+    ↑
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+
+  <script>
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    window.onscroll = function () {
+      const btn = document.getElementById("backToTop");
+      if (
+        document.body.scrollTop > 100 ||
+        document.documentElement.scrollTop > 100
+      ) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+  </script>
+</body>
+</html>

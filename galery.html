@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Galeri Wisata Banda Neira</title>
+  <link rel="icon" href="images/garuda.png" type="image/png" />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Banda Neira</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="kuliner.html">Culinary</a></li>
+          <li class="nav-item"><a class="nav-link" href="activity.html">Activities</a></li>
+          <li class="nav-item"><a class="nav-link" href="WisataSejarah.html">Historical Tourism</a></li>
+          <li class="nav-item"><a class="nav-link active" href="galery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="akomodasi.html">Accommodation</a></li>
+          
+        
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="custom-header text-white text-center py-5">
+    <div class="container">
+      <h1 class="display-4">Galeri Wisata Banda Neira</h1>
+      <p class="lead">Eksplorasi tempat-tempat menakjubkan yang wajib dikunjungi</p>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container my-5">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card">
+          <img
+            src="images/Fort_Belgica_Banda_Neira.jpg"
+            class="card-img-top"
+            alt="Benteng Belgica"
+          />
+          <div class="card-body">
+            <h5 class="card-title">Benteng Belgica</h5>
+            <p class="card-text">
+              Benteng peninggalan kolonial Belanda dengan pemandangan menakjubkan.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img
+            src="images/Gunung_Api.png"
+            class="card-img-top"
+            alt="Gunung Api Banda"
+          />
+          <div class="card-body">
+            <h5 class="card-title">Gunung Api Banda</h5>
+            <p class="card-text">
+              Gunung berapi aktif yang menjadi ikon alam Banda Neira.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img
+            src="images/Wisata_Bawah_Laut.jpg"
+            class="card-img-top"
+            alt="Bawah Laut Banda Neira"
+          />
+          <div class="card-body">
+            <h5 class="card-title">Keindahan Laut</h5>
+            <p class="card-text">
+              Surga bagi penyelam dengan keanekaragaman hayati laut tropis.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img
+            src="images/Perkebunan_pala.jpeg"
+            class="card-img-top"
+            alt="Pala Banda Neira"
+          />
+          <div class="card-body">
+            <h5 class="card-title">Perkebunan Pala</h5>
+            <p class="card-text">
+              Banda terkenal sebagai penghasil rempah-rempah, terutama pala.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img
+            src="images/Terumbu_karang.jpeg"
+            class="card-img-top"
+            alt="Terumbu karang Banda"
+          />
+          <div class="card-body">
+            <h5 class="card-title">Terumbu Karang</h5>
+            <p class="card-text">
+              Snorkeling dan diving dengan pemandangan bawah laut spektakuler.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center small-footer py-3">
+    <div class="container">
+      © 2025 Banda Neira. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Tombol kembali ke atas -->
+  <button
+    id="backToTop"
+    class="btn btn-dark"
+    onclick="scrollToTop()"
+    aria-label="Kembali ke atas"
+    style="display: none;"
+  >
+    ↑
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+
+  <script>
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    window.onscroll = function () {
+      const btn = document.getElementById("backToTop");
+      if (
+        document.body.scrollTop > 100 ||
+        document.documentElement.scrollTop > 100
+      ) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+  </script>
+</body>
+</html>
